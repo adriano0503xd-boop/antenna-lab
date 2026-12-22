@@ -5,5 +5,6 @@ Laboratorio virtual de antenas lineales: dipolo en el espacio libre y monopolo s
 Teoría de Campos Electromagnéticos, semana 14. Ingeniería Electrónica y Telecomunicaciones, Universidad Nacional de Piura.
 
 Integrantes: Canales More, Allison; Castillo Chapa, Jose; Pozo Requena, Benjamín; Salazar Sandoval, Franco; Vargas Sarango, Angel.
+
 Docente: Ing. Julio Sergio Adolfo Ancajima Mauriola.
 
