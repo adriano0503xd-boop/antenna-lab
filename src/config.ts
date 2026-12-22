@@ -4,6 +4,7 @@ export const TEAM = [
   'Pozo Requena, Benjamín',
   'Salazar Sandoval, Franco',
   'Vargas Sarango, Angel',
+  'Jara Tavara, Esteban',
 ]
 export const TEACHER = 'Ing. Julio Sergio Adolfo Ancajima Mauriola'
 export const COURSE = 'Teoría de Campos Electromagnéticos'
