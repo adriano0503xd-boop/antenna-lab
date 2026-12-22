@@ -1,10 +1,10 @@
 export const TEAM = [
   'Canales More, Allison',
   'Castillo Chapa, Jose',
+  'Jara Tavara, Esteban',
   'Pozo Requena, Benjamín',
   'Salazar Sandoval, Franco',
   'Vargas Sarango, Angel',
-  'Jara Tavara, Esteban',
 ]
 export const TEACHER = 'Ing. Julio Sergio Adolfo Ancajima Mauriola'
 export const COURSE = 'Teoría de Campos Electromagnéticos'
